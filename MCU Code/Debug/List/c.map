@@ -1,0 +1,24 @@
+RAM Allocation [bytes]
+Variable                                                                          Address   Size
+------------------------------------------------------------------------------------------------
+set_pass                                                                          0x0500      20
+
+EEPROM Allocation [bytes]
+Variable                                                                          Address   Size
+------------------------------------------------------------------------------------------------
+
+Register Allocation
+Variable                                                                          Register  Size
+------------------------------------------------------------------------------------------------
+button_count                                                                      R5           1
+
+FLASH Allocation [words]
+Function                                                                          Address   Size
+------------------------------------------------------------------------------------------------
+putchar0                                                                          0x000BF      6
+putchar1                                                                          0x000C5     10
+timer0_ovf_isr                                                                    0x000CF     26
+usart0_rx_isr                                                                     0x000E9     12
+usart1_rx_isr                                                                     0x000F5     24
+at_disconnect                                                                     0x0010D     25
+main                                                                              0x00126     76
